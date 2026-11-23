@@ -23,7 +23,6 @@
  */
 
 defined('MOODLE_INTERNAL') || die();
-// phpcs:disable moodle.Files.LineLength
 
 $string['barnote'] = 'Conta quem enviou ao menos uma mensagem neste fórum.';
 $string['cachedef_participation'] = 'Contagens de participação dos fóruns';
