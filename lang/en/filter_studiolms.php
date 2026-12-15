@@ -24,9 +24,35 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['assign_confirmed'] = 'Confirmed';
+$string['assign_done'] = 'Submitted';
+$string['assign_due'] = 'Due';
+$string['assign_dueextended'] = 'Due (extended)';
+$string['assign_files'] = '{$a->count} files, up to {$a->size} each';
+$string['assign_gradedgroups'] = 'Graded: {$a->count} of {$a->total} groups that submitted';
+$string['assign_gradedstudents'] = 'Graded: {$a->count} of {$a->total} students who submitted';
+$string['assign_groupnote'] = 'Counts the submission of each group, as the grading summary does.';
+$string['assign_ingroup'] = 'In group';
+$string['assign_members'] = 'Members';
+$string['assign_namesblind'] = 'Names are hidden while the assignment is anonymous.';
+$string['assign_notgraded'] = 'Not graded yet';
+$string['assign_notsubmitted'] = 'Not submitted yet';
+$string['assign_onefile'] = '1 file, up to {$a}';
+$string['assign_opens'] = 'Opens';
+$string['assign_partlygraded'] = 'Partly graded ({$a->count} of {$a->total})';
+$string['assign_student'] = 'Student';
+$string['assign_studentnote'] = 'Counts the students who submitted, as the grading summary does.';
+$string['assign_submission'] = 'Submission';
+$string['assign_submissions'] = 'Submissions';
+$string['assign_submittedby'] = 'Submitted by';
+$string['assign_table_groups'] = 'Submissions by group';
+$string['assign_table_missing'] = 'Students who have not submitted';
+$string['assign_title'] = 'About this assignment';
 $string['barnote'] = 'Counts who sent at least one message in this forum.';
 $string['cachedef_participation'] = 'Participation counts of forums';
 $string['count_of'] = '{$a->count} of {$a->total}';
+$string['enable_assigninfo'] = 'Assignment information widget';
+$string['enable_assigninfo_desc'] = 'Replace [ASSIGNINFO] in the description of an assignment with its dates and rules, as they apply to each person. Those who can grade also see the submissions: one row for each group when the students submit in groups, or the students who have not submitted yet.';
 $string['enable_coursemap'] = 'Course map widget';
 $string['enable_coursemap_desc'] = 'Replace [COURSEMAP] with the sections of the course as a path. Options: current=progress marks the steps by the activities each student has completed (default: by the date or the highlighted section); style=steps or style=tiles.';
 $string['enable_forumstats'] = 'Forum statistics widget';

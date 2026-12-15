@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
- * Builds the template context of the participation bar.
+ * Builds the template context of a bar with two parts.
  *
  * @package    filter_studiolms
  * @copyright  2026 Jean Lúcio
@@ -33,21 +33,27 @@ class bar {
     /**
      * Exports the context of the template.
      *
-     * @param int[] $counts The keys total (the whole population) and done (those with at least one message).
+     * @param int[] $counts The keys total (the whole population, above zero) and done.
      * @param int $hiddenbelow When above 0, the minimum class size that hides the bar from students.
+     * @param string[] $texts The title, the label of each part (done and todo) and the note; the ones of the forum by default.
      * @return array
      */
-    public static function export_context(array $counts, int $hiddenbelow = 0): array {
+    public static function export_context(array $counts, int $hiddenbelow = 0, array $texts = []): array {
         $total = $counts['total'];
         $numbers = ['done' => $counts['done'], 'todo' => max(0, $total - $counts['done'])];
-        $labels = ['done' => 'participated', 'todo' => 'notparticipated'];
+        $texts += [
+            'title' => get_string('participation', 'filter_studiolms'),
+            'done' => get_string('participated', 'filter_studiolms'),
+            'todo' => get_string('notparticipated', 'filter_studiolms'),
+            'note' => get_string('barnote', 'filter_studiolms'),
+        ];
         $percentages = participation::percentages($counts['done'], $total);
 
         $segments = [];
         foreach ($numbers as $key => $count) {
             $segments[] = [
                 'key' => $key,
-                'label' => get_string($labels[$key], 'filter_studiolms'),
+                'label' => $texts[$key],
                 'percent' => $percentages[$key],
                 'width' => number_format($count * 100 / $total, 2, '.', ''),
                 'hasbar' => $count > 0,
@@ -56,9 +62,9 @@ class bar {
         }
 
         return [
-            'title' => get_string('participation', 'filter_studiolms'),
+            'title' => $texts['title'],
             'segments' => $segments,
-            'note' => get_string('barnote', 'filter_studiolms'),
+            'note' => $texts['note'],
             'notice' => $hiddenbelow > 0 ? get_string('hiddenforstudents', 'filter_studiolms', $hiddenbelow) : '',
         ];
     }

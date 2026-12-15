@@ -17,9 +17,9 @@
 
 ## English
 
-**StudioLMS Widgets** (`filter_studiolms`) puts live information in the pages of a course: how much of the class has taken part in a forum, where the student is in the course, and the rules of a quiz as they are now. A teacher types a short marker in the text (`[FORUMSTATS]`, `[COURSEMAP]` or `[QUIZINFO]`) and the filter shows the data in its place when the page is shown, so it is always up to date. It needs no AI and no other plugin, and it is part of the [StudioLMS family](https://jeanlucio.github.io/studiolms/).
+**StudioLMS Widgets** (`filter_studiolms`) puts live information in the pages of a course: how much of the class has taken part in a forum, where the student is in the course, the rules of a quiz as they are now, and the dates of an assignment with, for the teacher, who has not submitted yet. A teacher types a short marker in the text (`[FORUMSTATS]`, `[COURSEMAP]`, `[QUIZINFO]` or `[ASSIGNINFO]`) and the filter shows the data in its place when the page is shown, so it is always up to date. It needs no AI and no other plugin, and it is part of the [StudioLMS family](https://jeanlucio.github.io/studiolms/).
 
-📚 **[Full documentation](https://jeanlucio.github.io/moodle-filter_studiolms/)**: the three widgets and their options, the integrations, the automated tests, and security details.
+📚 **[Full documentation](https://jeanlucio.github.io/moodle-filter_studiolms/)**: the four widgets and their options, the integrations, the automated tests, and security details.
 
 ### 📦 Requirements
 
@@ -38,9 +38,9 @@
 
 ## Português
 
-O **StudioLMS Widgets** (`filter_studiolms`) coloca informação ao vivo nas páginas de um curso: quanto da turma participou de um fórum, onde o estudante está no curso e as regras de um questionário como estão agora. O professor digita uma marca curta no texto (`[FORUMSTATS]`, `[COURSEMAP]` ou `[QUIZINFO]`) e o filtro mostra os dados no lugar dela quando a página é exibida, então está sempre atualizado. Não precisa de IA nem de outro plugin, e faz parte da [família StudioLMS](https://jeanlucio.github.io/studiolms/).
+O **StudioLMS Widgets** (`filter_studiolms`) coloca informação ao vivo nas páginas de um curso: quanto da turma participou de um fórum, onde o estudante está no curso, as regras de um questionário como estão agora e as datas de uma tarefa com, para o professor, quem ainda não enviou. O professor digita uma marca curta no texto (`[FORUMSTATS]`, `[COURSEMAP]`, `[QUIZINFO]` ou `[ASSIGNINFO]`) e o filtro mostra os dados no lugar dela quando a página é exibida, então está sempre atualizado. Não precisa de IA nem de outro plugin, e faz parte da [família StudioLMS](https://jeanlucio.github.io/studiolms/).
 
-📚 **[Documentação completa](https://jeanlucio.github.io/moodle-filter_studiolms/pt.html)**: os três widgets e suas opções, as integrações, os testes automatizados e os detalhes de segurança.
+📚 **[Documentação completa](https://jeanlucio.github.io/moodle-filter_studiolms/pt.html)**: os quatro widgets e suas opções, as integrações, os testes automatizados e os detalhes de segurança.
 
 ### 📦 Requisitos
 

@@ -55,7 +55,13 @@ final class settings_test extends \advanced_testcase {
             $found[$setting->name] = $setting->get_defaultsetting();
         }
         $this->assertSame(
-            ['enable_forumstats' => 1, 'enable_coursemap' => 1, 'enable_quizinfo' => 1, 'minclasssize' => 5],
+            [
+                'enable_forumstats' => 1,
+                'enable_coursemap' => 1,
+                'enable_quizinfo' => 1,
+                'enable_assigninfo' => 1,
+                'minclasssize' => 5,
+            ],
             array_map(fn($value) => is_numeric($value) ? (int) $value : $value, $found)
         );
 

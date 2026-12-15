@@ -24,9 +24,35 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['assign_confirmed'] = 'Confirmaram';
+$string['assign_done'] = 'Enviaram';
+$string['assign_due'] = 'Entrega';
+$string['assign_dueextended'] = 'Entrega (prorrogada)';
+$string['assign_files'] = '{$a->count} arquivos, até {$a->size} cada';
+$string['assign_gradedgroups'] = 'Avaliados: {$a->count} de {$a->total} grupos que enviaram';
+$string['assign_gradedstudents'] = 'Avaliados: {$a->count} de {$a->total} estudantes que enviaram';
+$string['assign_groupnote'] = 'Conta o envio de cada grupo, como o sumário de avaliação.';
+$string['assign_ingroup'] = 'Em grupo';
+$string['assign_members'] = 'Integrantes';
+$string['assign_namesblind'] = 'Os nomes ficam ocultos enquanto a tarefa é anônima.';
+$string['assign_notgraded'] = 'Falta avaliar';
+$string['assign_notsubmitted'] = 'Ainda não enviaram';
+$string['assign_onefile'] = '1 arquivo, até {$a}';
+$string['assign_opens'] = 'Abertura';
+$string['assign_partlygraded'] = 'Parcial ({$a->count} de {$a->total})';
+$string['assign_student'] = 'Estudante';
+$string['assign_studentnote'] = 'Conta os estudantes que enviaram, como o sumário de avaliação.';
+$string['assign_submission'] = 'Envio';
+$string['assign_submissions'] = 'Envios';
+$string['assign_submittedby'] = 'Enviado por';
+$string['assign_table_groups'] = 'Envios por grupo';
+$string['assign_table_missing'] = 'Estudantes que ainda não enviaram';
+$string['assign_title'] = 'Sobre esta tarefa';
 $string['barnote'] = 'Conta quem enviou ao menos uma mensagem neste fórum.';
 $string['cachedef_participation'] = 'Contagens de participação dos fóruns';
 $string['count_of'] = '{$a->count} de {$a->total}';
+$string['enable_assigninfo'] = 'Widget de informações da tarefa';
+$string['enable_assigninfo_desc'] = 'Troca [ASSIGNINFO] na descrição de uma tarefa pelas datas e regras dela, como valem para cada pessoa. Quem pode avaliar também vê os envios: uma linha para cada grupo quando os estudantes enviam em grupos, ou os estudantes que ainda não enviaram.';
 $string['enable_coursemap'] = 'Widget do mapa do curso';
 $string['enable_coursemap_desc'] = 'Troca [COURSEMAP] pelas seções do curso como um percurso. Opções: current=progress marca as etapas pelas atividades que cada estudante concluiu (padrão: pela data ou pela seção destacada); style=steps ou style=tiles.';
 $string['enable_forumstats'] = 'Widget das estatísticas de fórum';

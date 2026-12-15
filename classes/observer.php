@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
- * Observers that keep the cached counts of a forum fresh.
+ * Observers that keep the counts of a forum fresh and the names of an assignment out of the calendar.
  *
  * @package    filter_studiolms
  * @copyright  2026 Jean Lúcio
@@ -25,9 +25,10 @@
 namespace filter_studiolms;
 
 use filter_studiolms\local\participation;
+use filter_studiolms\widget\assigninfo;
 
 /**
- * Forgets the cached participation of a forum when its posts change.
+ * Reacts to the events of the activities the widgets read.
  */
 class observer {
     /**
@@ -54,5 +55,14 @@ class observer {
                 participation::invalidate($forumid);
             }
         }
+    }
+
+    /**
+     * A teacher granted an extension: the description filtered next goes to the calendar of the student.
+     *
+     * @param \core\event\base $event The assignment event.
+     */
+    public static function extension_granted(\core\event\base $event): void {
+        assigninfo::hold((int) $event->contextinstanceid);
     }
 }

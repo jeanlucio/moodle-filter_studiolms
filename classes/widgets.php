@@ -24,6 +24,7 @@
 
 namespace filter_studiolms;
 
+use filter_studiolms\widget\assigninfo;
 use filter_studiolms\widget\coursemap;
 use filter_studiolms\widget\forumstats;
 use filter_studiolms\widget\quizinfo;
@@ -42,7 +43,7 @@ class widgets {
      * @return widget[] The widgets indexed by marker name.
      */
     public static function all(): array {
-        $widgets = [new forumstats(), new coursemap(), new quizinfo()];
+        $widgets = [new forumstats(), new coursemap(), new quizinfo(), new assigninfo()];
         $bymarker = [];
         foreach ($widgets as $widget) {
             $bymarker[$widget->get_marker()] = $widget;

@@ -157,9 +157,9 @@ final class filter_test extends \advanced_testcase {
 
         set_config('enable_forumstats', 0, 'filter_studiolms');
         $this->assertSame('<p>A  B</p>', $forumfilter->filter($text));
-        $this->assertSame(['coursemap', 'quizinfo'], widgets::enabled());
+        $this->assertSame(['coursemap', 'quizinfo', 'assigninfo'], widgets::enabled());
         set_config('enable_forumstats', 1, 'filter_studiolms');
-        $this->assertSame(['forumstats', 'coursemap', 'quizinfo'], widgets::enabled());
+        $this->assertSame(['forumstats', 'coursemap', 'quizinfo', 'assigninfo'], widgets::enabled());
 
         $this->setGuestUser();
         $this->assertSame('<p>A  B</p>', $forumfilter->filter($text));
@@ -407,7 +407,7 @@ final class filter_test extends \advanced_testcase {
         $this->assertSame('', $this->make_filter(\context_course::instance($course->id))->filter('[QUIZINFO]'));
         set_config('enable_quizinfo', 0, 'filter_studiolms');
         $this->assertSame('', $filter->filter('[QUIZINFO]'));
-        $this->assertSame(['forumstats', 'coursemap'], widgets::enabled());
+        $this->assertSame(['forumstats', 'coursemap', 'assigninfo'], widgets::enabled());
     }
 
     /**

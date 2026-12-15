@@ -6,6 +6,7 @@ Digite a marca no texto em que o widget deve aparecer, numa linha só dela. O te
 
 * Na **descrição de um fórum**: `[FORUMSTATS]`
 * Na **descrição de um questionário**: `[QUIZINFO]`
+* Na **descrição de uma tarefa**: `[ASSIGNINFO]`
 * Em qualquer **página, rótulo, descrição ou resumo de seção** de um curso: `[COURSEMAP]`
 
 Com o **StudioLMS Editor** instalado você nem precisa digitar: a aba **Widgets** do diálogo dele insere a marca como um bloco (veja [Integrações](#integrations)).
@@ -20,6 +21,12 @@ Uma opção é escrita depois do nome, como `nome=valor`:
 | `style` | `auto` (padrão), `steps`, `tiles` | O visual do mapa. `auto` escolhe cartões para um curso com mais de 12 seções |
 
 Por exemplo: `[COURSEMAP current=progress style=tiles]`. Um nome ou valor que não esteja na lista é ignorado, e uma marca com um nome que o filtro não conhece é removida.
+
+## O que saber sobre o widget da tarefa
+
+* **Antes da abertura.** Com "Sempre exibir descrição" desligado, o Moodle esconde a descrição da tarefa até ela abrir, e o widget fica escondido junto.
+* **Na página do curso.** Com "Exibir descrição na página do curso" ligado, o widget aparece também lá, para cada pessoa como na página da tarefa.
+* **Os números e o sumário de avaliação.** A barra conta as mesmas pessoas que o sumário de avaliação da tarefa, com "Todos os participantes" escolhido. Em dois casos podem diferir: o sumário ainda conta o envio de um grupo que foi apagado, e ainda conta como enviado um grupo cuja tentativa foi reaberta. O widget mostra só os grupos que existem, como estão agora.
 
 ## Onde ele precisa estar ligado
 

@@ -36,3 +36,7 @@ $observers[] = [
     'eventname' => '\\mod_forum\\event\\discussion_moved',
     'callback' => '\\filter_studiolms\\observer::discussion_moved',
 ];
+$observers[] = [
+    'eventname' => '\\mod_assign\\event\\extension_granted',
+    'callback' => '\\filter_studiolms\\observer::extension_granted',
+];
