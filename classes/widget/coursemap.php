@@ -69,7 +69,7 @@ class coursemap implements widget {
      */
     private function get_course_id(\context $context): int {
         $coursecontext = $context->get_course_context(false);
-        if (!$coursecontext || (int) $coursecontext->instanceid === SITEID) {
+        if (!$coursecontext || (int) $coursecontext->instanceid === (int) SITEID) {
             return 0;
         }
         return (int) $coursecontext->instanceid;

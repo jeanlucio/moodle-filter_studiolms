@@ -361,6 +361,21 @@ final class filter_test extends \advanced_testcase {
     }
 
     /**
+     * The front page has no course map, even when it has a section that everyone can see.
+     */
+    public function test_coursemap_is_empty_on_a_front_page_with_a_section(): void {
+        $this->resetAfterTest();
+        $this->setAdminUser();
+        course_create_sections_if_missing(SITEID, [1]);
+        if (!course_get_format(get_site())->uses_sections()) {
+            $this->markTestSkipped('The front page of this Moodle version does not use sections, so it has no steps to show.');
+        }
+        $this->assertNotNull(\filter_studiolms\local\course_sections::get_steps((int) SITEID));
+
+        $this->assertSame('', $this->make_filter(\context_course::instance(SITEID))->filter('[COURSEMAP]'));
+    }
+
+    /**
      * The quiz rules in the description of a quiz: real numbers, the student's own override, and nothing elsewhere.
      *
      * @return void
